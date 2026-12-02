@@ -1,0 +1,6 @@
+{
+    "compilerOptions": {
+        // "baseUrl": ".", Devido a um erro no código estou removendo essa sessão, pq segundo TypeScript, ele o marcou como obsoleto e prevê removê-lo
+        "paths": {"@/*":["./src/*"]}
+    }
+}
