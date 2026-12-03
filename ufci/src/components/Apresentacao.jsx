@@ -11,7 +11,7 @@ export default function Apresentacao(){
     const {scrollYProgress: p} = useScroll({target: ref, offset: ["start start", "end end"]});
 
     return(
-        <section ref={ref} id="inicio" className="relative h- [540vh] bg-[#010e22]">
+        <section ref={ref} id="inicio" className="relative h-[540vh] bg-[#010e22]">
             <div className="sticky top-0 isolate h-screen overflow-hidden">
                 {cenas.map((c) =>(
                     <Cena key={c.src} cena={c} p={p}/>
